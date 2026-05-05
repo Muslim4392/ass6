@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <h1>head or tail</h1>
+        <img  id="coin" alt="Coin Image" src="">
+        <h2 id="result">click</h2>
+
+        <button onclick="toss()">Toss</button>
+    </div>
+</body>
+<script>
+    function toss(){
+        let random = Math.random();
+        let coin = document.getElementById("coin");
+        let result = document.getElementById("result");
+        if(random < 0.5){
+            coin.src = "";
+            result.textContent = "Head";
+        }
+        else{
+            coin.src = "";
+            result.textContent = "Tail";
+            coin.src = "";
+        }
+    }
+</script>
+</html>
